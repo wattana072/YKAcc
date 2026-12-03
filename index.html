@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>บัญชีตักบาตรพระหมื่นรูป | ศูนย์อบรมเยาวชนกาญจนบุรี</title>
-  <meta name="description" content="ระบบเว็บแอปพลิเคชันบัญชีตักบาตรพระหมื่นรูป ศูนย์อบรมเยาวชนกาญจนบุรี" />
+  <title>บัญชีศูนย์อบรมเยาวชนกาญจนบุรี</title>
+  <meta name="description" content="ระบบเว็บแอปพลิเคชันบัญชีศูนย์อบรมเยาวชนกาญจนบุรี" />
 
   <!-- Favicon 'YK' โทนสีเขียวพาสเทล -->
   <link
@@ -1236,7 +1236,7 @@
         <div class="brand-logo" aria-label="โลโก้ YK">YK</div>
         <div class="brand-titles">
           <span class="chip" id="orgBadgeText">ศูนย์อบรมเยาวชนกาญจนบุรี</span>
-          <h1 id="appTitleText">บัญชีตักบาตรพระหมื่นรูป</h1>
+          <h1 id="appTitleText">บัญชีศูนย์อบรมเยาวชนกาญจนบุรี</h1>
           <p>ระบบบันทึกบัญชีรายรับ-รายจ่าย และจัดเก็บหลักฐานออนไลน์</p>
         </div>
       </div>
@@ -1479,7 +1479,7 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
               สรุปภาพรวมบัญชี รายรับ / รายจ่าย
             </h2>
-            <p id="summarySubtitle">สรุปยอดบัญชีตักบาตรพระหมื่นรูป ศูนย์อบรมเยาวชนกาญจนบุรี</p>
+            <p id="summarySubtitle">สรุปยอดบัญชีศูนย์อบรมเยาวชนกาญจนบุรี</p>
           </div>
 
           <div class="month-filter-group">
@@ -1837,7 +1837,7 @@
        SET 2: ตั้งค่าข้อมูลโครงการและโครงสร้างอ้างอิง (APP_METADATA_SET)
        ======================================================================== */
     const APP_METADATA_SET = {
-      APP_NAME: 'บัญชีตักบาตรพระหมื่นรูป',
+      APP_NAME: 'บัญชีศูนย์อบรมเยาวชนกาญจนบุรี',
       ORG_NAME: 'ศูนย์อบรมเยาวชนกาญจนบุรี',
       SHEET_ID: '1ut8giopZwx1NR16GoG33wTPTOzeFKgGk5jwvYZgCL1c',
       SHEET_NAME: 'account',
@@ -1981,7 +1981,7 @@
 
     async function refreshAllData() {
       try {
-        const result = await callGasApi('getAllData', {}, 'กำลังดึงรายการบัญชีตักบาตรพระหมื่นรูป...');
+        const result = await callGasApi('getAllData', {}, 'กำลังดึงรายการบัญชีศูนย์อบรมเยาวชนกาญจนบุรี...');
         syncStateFromBackend(result);
         renderEverything();
       } catch (err) {
@@ -2656,7 +2656,7 @@
       const list = getSummaryTransactions();
       document.getElementById('summarySubtitle').textContent =
         APP_STATE.summaryMonthMode === 'all'
-          ? 'สรุปข้อมูลสะสมทุกเดือน — บัญชีตักบาตรพระหมื่นรูป'
+          ? 'สรุปข้อมูลสะสมทุกเดือน — บัญชีศูนย์อบรมเยาวชนกาญจนบุรี'
           : 'สรุปข้อมูลประจำเดือน ' + formatThaiMonthYear(APP_STATE.summarySelectedMonth);
 
       let totalInc = 0;
@@ -2841,7 +2841,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = 'สรุปบัญชีตักบาตรพระหมื่นรูป_' + getTodayIso() + '.csv';
+      a.download = 'สรุปบัญชีศูนย์อบรมเยาวชนกาญจนบุรี_' + getTodayIso() + '.csv';
       document.body.appendChild(a);
       a.click();
       a.remove();
